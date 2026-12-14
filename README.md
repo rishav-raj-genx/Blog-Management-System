@@ -24,8 +24,8 @@ A full-stack (MERN) monorepo application for managing blog posts. It features us
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository_url>
-   cd blog-management-system
+   git clone https://github.com/rishav-raj-genx/Blog-Management-System.git
+   cd Blog-Management-System
    ```
 
 2. **Install dependencies:**
@@ -80,12 +80,27 @@ VITE_API_URL=http://localhost:5000/api
 | GET    | `/api/admin/posts`       | Get all posts for admin panel   | Admin    |
 | DELETE | `/api/admin/posts/:id`   | Delete any post (Admin)         | Admin    |
 
-## Screenshots
-*(Add placeholders/screenshots here)*
+## Verification & Testing
 
-## Deployment Links
-- **Frontend (Vercel):** *[Link Pending]*
-- **Backend (Render/Railway):** *[Link Pending]*
+```bash
+# Backend auth & middleware unit tests (7/7 passing)
+pnpm --dir backend install
+pnpm --dir backend test
+
+# Frontend lint & production build
+pnpm --dir frontend install
+pnpm --dir frontend lint
+pnpm --dir frontend build
+```
+
+## Deployment Status & Limitations
+
+- **Frontend (Vercel):** [https://blog-management-system-ruby-seven.vercel.app](https://blog-management-system-ruby-seven.vercel.app)
+- **Backend API (Render):** `https://blog-management-system-s8eg.onrender.com` *(currently suspended on free tier, so the live frontend renders its UI and auth views but shows a network error on `/api/posts` until the backend is resumed or run locally with MongoDB Atlas).*
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Project Documentation
 

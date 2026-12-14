@@ -348,7 +348,7 @@
   width: 100%;
   max-width: 1180px;
   padding: 0 5vw 5rem;
-  color: #25231f;
+  color: var(--text-h, #25231f);
 }
 
 .feed-shell .site-header {
@@ -364,7 +364,7 @@
 .feed-login {
   border: 0;
   background: transparent;
-  color: #25231f;
+  color: var(--text-h, #25231f);
   cursor: pointer;
 }
 
